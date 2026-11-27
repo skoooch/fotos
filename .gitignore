@@ -17,3 +17,4 @@ MLVcode/.DS_Store*
 .venv/*
 *.pkl
 *.log
+!harvey_small/*
